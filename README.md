@@ -87,3 +87,57 @@ Hole filling and binary mask generation.
 High-activation seed-region identification.
 
 The resulting masks provide a spatial representation of the regions highlighted by the model.
+
+
+
+Project Structure
+
+LEXO-Net-WO/
+│
+├── Data.ipynb
+├── README.md
+├── requirements.txt
+├── main.py
+│
+└── lexonet/
+    ├── __init__.py
+    │
+    ├── config/
+    │   ├── __init__.py
+    │   └── settings.py
+    │
+    ├── data/
+    │   ├── __init__.py
+    │   └── dataset.py
+    │
+    ├── models/
+    │   ├── __init__.py
+    │   └── lexnet.py
+    │
+    ├── training/
+    │   ├── __init__.py
+    │   └── engine.py
+    │
+    ├── explainability/
+    │   ├── __init__.py
+    │   └── gradcam.py
+    │
+    ├── segmentation/
+    │   ├── __init__.py
+    │   └── heatmap_masks.py
+    │
+    ├── optimization/
+    │   ├── __init__.py
+    │   └── walrus.py
+    │
+    ├── evaluation/
+    │   ├── __init__.py
+    │   └── metrics.py
+    │
+    ├── pipeline/
+    │   ├── __init__.py
+    │   └── workflows.py
+    │
+    └── utils/
+        ├── __init__.py
+        └── io.py
